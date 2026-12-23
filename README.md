@@ -27,24 +27,24 @@ I'm working towards a career in **cloud security engineering**, with a focus on 
 
 ## 🚀 Projects
 
-### 🌍 Modular Homes with a 3D Earth *(Bachelor's thesis)*
+### [🌍 Modular Homes with a 3D Earth *(Bachelor's thesis)*](https://github.com/GGmenser/bachelors-project-2025)
 A React app on Azure Static Web Apps with an interactive 3D globe. Select a region and Azure OpenAI gives a real-time analysis of how suitable it is for a modular house.
 - Secrets and API keys stored in Azure Key Vault
 - Front end aligned with OWASP security standards
 
 `React` `Three.js` `Azure Static Web Apps` `Azure OpenAI` `Key Vault` `OpenWeather API`
 
-### 🧪 Virtualised Penetration Testing Lab
-A VirtualBox sandbox with a Kali Linux attacker and an Ubuntu target running DVWA, used to analyse web vulnerabilities and practise permission hardening.
+### [🤖 CS50 Python Final Project](https://github.com/GGmenser/cs50-python-project)
+A command-line implementation of the classic Hangman game, written in Python.
 
-`Kali Linux` `Ubuntu` `DVWA` `VirtualBox`
+`Python`
 
-### 🚩 Docker CTF Challenge
+### [🚩 Docker CTF Challenge](https://github.com/GGmenser/ctf-challange)
 A Capture The Flag challenge packaged in Docker.
 
 `Docker` `CTF`
 
-[### 🦠 WannaCry Analysis and Demo] (https://github.com/GGmenser/cdci-wannacry-demo)
+### [🦠 WannaCry Analysis and Demo](https://github.com/GGmenser/cdci-wannacry-demo)
 A demonstration of how the WannaCry ransomware worked, how it spread and how to defend against it.
 
 `Ransomware` `Malware analysis` `SMB` `MS17-010`
