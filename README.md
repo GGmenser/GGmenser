@@ -44,7 +44,7 @@ A Capture The Flag challenge packaged in Docker.
 
 `Docker` `CTF`
 
-### [🦠 WannaCry Analysis and Demo] (https://github.com/GGmenser/cdci-wannacry-demo)
+[### 🦠 WannaCry Analysis and Demo] (https://github.com/GGmenser/cdci-wannacry-demo)
 A demonstration of how the WannaCry ransomware worked, how it spread and how to defend against it.
 
 `Ransomware` `Malware analysis` `SMB` `MS17-010`
