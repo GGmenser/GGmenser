@@ -1,51 +1,73 @@
 # Hi, I'm Rares 👋
 
-Early-career cybersecurity professional focused on **cloud security engineering**.
-Master's student in Advanced Cyber Security at Politehnica Bucharest.
+**NOC Engineer at Magnetic IT Services** · **M.Sc. student in Advanced Cyber Security** · Bucharest, Romania
 
-## Background
-- SOC and NOC apprenticeships: incident response, infrastructure monitoring, networking (BGP, OSPF)
-- Bachelor's degree, Faculty of Applied Sciences, University Politehnica of Bucharest
+I'm working towards a career in **cloud security engineering**, with a focus on cloud defence, networking and secure systems. As a former professional volleyball player, I learned that consistency is what gets results.
 
-## Skills
-- **Cloud:** Microsoft Azure, Azure OpenAI
-- **Security:** incident response, lab pentesting, malware behaviour analysis
-- **Infrastructure:** networking, Docker, OpenVPN, Linux and Windows VMs
-- **Programming:** Python, JavaScript, React.js, HTML, CSS, SQL, C++, Java
-- **Tools:** Git
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rares-hagatis-dranca-08aa06195/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raresnet@gmail.com)
 
-## Certifications
-- CompTIA Security+
-- ISC2 Certified in Cybersecurity (CC)
-- Microsoft Azure Fundamentals (AZ-900)
-- Cisco Networking Academy: CyberOps Associate
-- [Blue Team certification name]
-- TryHackMe: Pre Security
-- CS50 Python
-- DevOps bootcamp: [name]
-- Micro-credentials (Digital4Security): [names]
-- 📚 In progress: Azure Administrator (AZ-104)
+## 💼 Experience
 
-## Projects
+**NOC Engineer**, Magnetic IT Services *(Aug 2026 – present)*
+- Troubleshooting infrastructure, network and access issues within SLA targets
+- Server monitoring, capacity planning and backup validation
+- Analysing logs and security alerts to contain and remediate risks
 
-### [Modular Homes with an AI-powered 3D globe](link)
-Bachelor's thesis. A React website hosted on Azure. Select a region on a 3D globe and Azure OpenAI explains why you should or shouldn't buy a modular house there.
-`React` `JavaScript` `Azure` `Azure OpenAI` `Git`
+**SOC Analyst 1 (Apprenticeship)**, Smarttech247 *(Jun – Sep 2024)*
+- Risk analysis and infrastructure monitoring for enterprise clients
+- Incident triage, containment and resolution
 
-### [Docker CTF challenge](link)
-A Capture The Flag challenge packaged in Docker. [Category, what the player has to find, how to run it]
+## 🛠️ Skills
+
+- **Cloud:** Microsoft Azure, Azure OpenAI, Microsoft 365 administration
+- **Security:** SIEM, EDR, IDS/IPS, Splunk / ELK, Wireshark
+- **Infrastructure:** networking, Docker, virtualisation, Linux administration basics
+- **Development:** Python, C/C++, Java, SQL, JavaScript, React.js
+
+## 🚀 Projects
+
+### 🌍 Modular Homes with a 3D Earth *(Bachelor's thesis)*
+A React app on Azure Static Web Apps with an interactive 3D globe. Select a region and Azure OpenAI gives a real-time analysis of how suitable it is for a modular house.
+- Secrets and API keys stored in Azure Key Vault
+- Front end aligned with OWASP security standards
+
+`React` `Three.js` `Azure Static Web Apps` `Azure OpenAI` `Key Vault` `OpenWeather API`
+
+### 🧪 Virtualised Penetration Testing Lab
+A VirtualBox sandbox with a Kali Linux attacker and an Ubuntu target running DVWA, used to analyse web vulnerabilities and practise permission hardening.
+
+`Kali Linux` `Ubuntu` `DVWA` `VirtualBox`
+
+### 🚩 Docker CTF Challenge
+A Capture The Flag challenge packaged in Docker.
+
 `Docker` `CTF`
 
-### [WannaCry analysis and demo](link)
+### 🦠 WannaCry Analysis and Demo
 A demonstration of how the WannaCry ransomware worked, how it spread and how to defend against it.
 
-[![WannaCry demo video](https://img.youtube.com/vi/VIDEO_ID/hqdefault.jpg)](https://youtu.be/VIDEO_ID)
+`Ransomware` `Malware analysis` `SMB` `MS17-010`
 
-`Malware analysis` `Ransomware` `SMB` `MS17-010`
+### 🔎 TryHackMe Labs
+Hands-on practice in incident response, network traffic analysis with Wireshark, malware containment and Linux hardening.
 
-### [Pentest home lab](link)
-An OpenVPN server and a DVWA target running in Docker, used to practise penetration testing.
-`Docker` `OpenVPN` `DVWA`
+## 📜 Certifications
 
-## Contact
-[LinkedIn](link) · [Email](mailto:you@example.com)
+- CompTIA Security+ *(2025)*
+- ISC2 Certified in Cybersecurity (CC) *(2025)*
+- Microsoft Azure Fundamentals, AZ-900 *(2025)*
+- TryHackMe SOC Level 1 *(2026)*
+- TryHackMe Pre Security *(2025)*
+- CS50's Python, Harvard University *(2026)*
+
+**In progress:** Azure Administrator (AZ-104) · Cisco CyberOps Associate · DevOps Bootcamp (TechWorld with Nana)
+
+## 🎓 Education
+
+- **M.Sc. Advanced Cyber Security**, University POLITEHNICA Bucharest, Faculty of Automatic Control and Computers *(2026 – 2028)*
+- **B.Sc. Computer Science**, University POLITEHNICA Bucharest, Faculty of Applied Sciences *(2021 – 2025)*
+
+## 🗣️ Languages
+
+Romanian (native) · English (advanced)
